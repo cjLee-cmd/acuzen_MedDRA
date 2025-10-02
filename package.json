@@ -1,0 +1,20 @@
+{
+  "name": "test_meddra",
+  "version": "1.0.0",
+  "description": "증상을 입력하여 MedDRA (Medical Dictionary for Regulatory Activities) 코드와 용어를 검색하는 웹 애플리케이션입니다.",
+  "main": "app.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1"
+  }
+}
